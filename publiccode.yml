@@ -1,0 +1,58 @@
+publiccodeYmlVersion: "0.8"
+name: PHP Audit Logger
+url: https://github.com/minvws/nl-rdo-php-audit-logger
+softwareType: library
+developmentStatus: stable
+
+organisation:
+  uri: https://github.com/minvws
+  name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+platforms:
+  - web
+
+categories:
+  - it-security
+  - compliance-management
+
+description:
+  en:
+    localisedName: PHP Audit Logger
+    shortDescription: >-
+      Framework-agnostic PHP library for writing audit log events, optionally
+      with PII data and encryption.
+    longDescription: |
+      PHP Audit Logger provides a generic audit logging service. It allows you
+      to easily log events to destinations such as a PSR-3 compatible logger
+      (for example syslog or Monolog) or a file.
+
+      Log events can be logged with or without PII data, which is data that can
+      be used to identify a person. Depending on the logging destination, the
+      PII data is sent or not. Data can be automatically encrypted with a
+      public/private key pair, so that logs can be written but not directly
+      read.
+
+      The library is not coupled to a framework. Separate packages provide
+      integrations for Laravel and Symfony.
+    features:
+      - Fluent interface to build audit log events
+      - Predefined events with unique event codes
+      - Logging through any PSR-3 compatible logger
+      - Logging to a file
+      - Optional logging of PII data
+      - Encryption of log data with libsodium
+      - Custom log events
+
+legal:
+  license: EUPL-1.2
+  mainCopyrightOwner: Ministerie van Volksgezondheid, Welzijn en Sport
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - en
