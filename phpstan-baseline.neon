@@ -25,12 +25,6 @@ parameters:
 			path: tests/Loggers/PsrLoggerTest.php
 
 		-
-			message: '#^Parameter \#2 \$string of function explode expects string, mixed given\.$#'
-			identifier: argument.type
-			count: 2
-			path: tests/Loggers/PsrLoggerTest.php
-
-		-
 			message: '#^Parameter \#2 \$string of static method PHPUnit\\Framework\\Assert\:\:assertStringStartsWith\(\) expects string, mixed given\.$#'
 			identifier: argument.type
 			count: 2

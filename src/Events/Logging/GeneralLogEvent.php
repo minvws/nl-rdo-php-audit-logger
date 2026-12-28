@@ -218,9 +218,11 @@ abstract class GeneralLogEvent implements LogEventInterface
     /**
      * Remove private fields from the request data, if found
      *
-     * @param array<string,mixed> $data
+     * @template TKey of array-key
      *
-     * @return array<string,mixed> $data
+     * @param array<TKey,mixed> $data
+     *
+     * @return array<TKey,mixed> $data
      */
     public function scrubPiiData(array $data): array
     {
